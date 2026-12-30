@@ -28,7 +28,7 @@ A Windows classroom quiz app for local networks. Teachers post questions, studen
 
 **What happens when two students buzz in at once?** The server checks the round and records the winner under the same lock. Later requests can’t overwrite the winner. For multiple-choice questions, a per-round set of student IDs prevents duplicate scoring.
 
-[Run locally](https://github.com/Chloe-nly/ClassroomBuzzerSystem#本地运行) · [Winner selection](https://github.com/Chloe-nly/ClassroomBuzzerSystem/blob/master/ClassroomBuzzerServer/BuzzerServer.cs#L352-L394) · [Duplicate handling](https://github.com/Chloe-nly/ClassroomBuzzerSystem/blob/master/ClassroomBuzzerServer/BuzzerServer.cs#L489-L517)
+[Run locally](https://github.com/Chloe-nly/ClassroomBuzzerSystem#本地运行) · [Winner selection](https://github.com/Chloe-nly/ClassroomBuzzerSystem/blob/0337b5df3eaa824423ad60fbbec6f579fb730fea/ClassroomBuzzerServer/BuzzerServer.cs#L352-L394) · [Duplicate handling](https://github.com/Chloe-nly/ClassroomBuzzerSystem/blob/0337b5df3eaa824423ad60fbbec6f579fb730fea/ClassroomBuzzerServer/BuzzerServer.cs#L489-L517)
 
 `C#` · `.NET 10` · `Windows Forms` · `TCP` · `EF Core` · `SQL Server LocalDB`
 
