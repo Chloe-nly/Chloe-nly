@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Chloe 👋</h1>
 <p align="center"><strong>AI Systems · AI Agents · Machine Learning</strong></p>
-<p align="center">I build AI applications and contribute to open source.<br>I'm looking for an internship in AI engineering or machine learning.</p>
+<p align="center">I build AI applications and contribute to open source.</p>
 
 ## Self-Improving AI Agents
 
