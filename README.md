@@ -2,13 +2,13 @@
 <p align="center"><strong>AI Systems · AI Agents · Machine Learning</strong></p>
 <p align="center">I build AI applications and contribute to open source.<br>I'm looking for an internship in AI engineering or machine learning.</p>
 
-## Machine learning
+## Self-Improving AI Agents
 
-### [QueryLab](https://github.com/Chloe-nly/QueryLab) · Learning to rank SQL rewrites
+### [QueryLab](https://github.com/Chloe-nly/QueryLab) — An RSI-Inspired SQL Optimization Agent
 
-**Can a query optimizer learn from its mistakes?** I built QueryLab to compare PostgreSQL’s cost estimates with actual execution times. It checks each rewrite against the original query row by row, then uses timing feedback to rank rewrites for new queries.
+**What should an agent do when a faster query drops 22 products from a report?** I built QueryLab to explore recursive self-improvement (RSI) in SQL optimization. The agent checks each rewrite against the original results, uses mismatches to guide its next proposal, and keeps a faster strategy only after it passes correctness and performance checks.
 
-I trained the ranker on 100 queries and tested it on 40 held-out queries from a synthetic e-commerce workload. Across five runs, the median reduction in total query time was **1.74%** compared with the initial cost-based ranking. In each run, 4–7 queries slowed down by more than 5%. The workbench lets you inspect the SQL and timings behind each regression.
+QueryLab improves its rewrite choices and ranking weights within a fixed set of rules. In a separate ranking experiment, I trained it on 100 synthetic e-commerce queries and tested it on 40 held-out queries. Across five runs, total query time fell by a median of **1.74%** relative to the initial cost-based ranking. Each run also had 4–7 queries that slowed down by more than 5%.
 
 [Run locally](https://github.com/Chloe-nly/QueryLab/blob/main/README.en.md#run-locally) · [Architecture](https://github.com/Chloe-nly/QueryLab/blob/main/docs/architecture.md) · [Benchmark results](https://github.com/Chloe-nly/QueryLab/blob/main/docs/experiments.md)
 
