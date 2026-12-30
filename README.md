@@ -17,8 +17,8 @@ I contributed two companion apps to [PenguinHarness](https://github.com/Prism-Sh
 
 | Project | What I built | Merged PR |
 | --- | --- | --- |
-| [🐧 Penguin Hut · 企鹅小屋](https://github.com/Prism-Shadow/penguin-harness-apps/tree/main/plugins/penguin-hut) | A penguin that keeps you company during a study session. Local rules drive its behavior and focus timer. Only chat calls the model. | [#46](https://github.com/Prism-Shadow/penguin-harness-apps/pull/46) |
-| [☁️ Cloudy Planet · 云上星球](https://github.com/Prism-Shadow/penguin-harness-apps/tree/main/plugins/cloudy-planet) | A mood journal with a conversational companion. Users can chat through PenguinHarness or connect an OpenAI-compatible API. | [#72](https://github.com/Prism-Shadow/penguin-harness-apps/pull/72) |
+| [🐧 Penguin Hut](https://github.com/Prism-Shadow/penguin-harness-apps/tree/main/plugins/penguin-hut)<br>[企鹅小屋 · 中文说明](https://github.com/Prism-Shadow/penguin-harness-apps/blob/main/plugins/penguin-hut/README.zh.md) | A penguin that keeps you company during a study session. Local rules drive its behavior and focus timer. Only chat calls the model. | [#46](https://github.com/Prism-Shadow/penguin-harness-apps/pull/46) |
+| [☁️ Cloudy Planet](https://github.com/Prism-Shadow/penguin-harness-apps/tree/main/plugins/cloudy-planet)<br>[云上星球 · 中文说明](https://github.com/Prism-Shadow/penguin-harness-apps/blob/main/plugins/cloudy-planet/README.zh.md) | A mood journal with a conversational companion. Users can chat through PenguinHarness or connect an OpenAI-compatible API. | [#72](https://github.com/Prism-Shadow/penguin-harness-apps/pull/72) |
 
 ## Software engineering
 
