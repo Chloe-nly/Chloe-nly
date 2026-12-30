@@ -2,6 +2,15 @@
 <p align="center"><strong>AI Systems · AI Agents · Machine Learning</strong></p>
 <p align="center">I build AI applications and contribute to open source.<br>I'm looking for an internship in AI engineering or machine learning.</p>
 
+## Multi-agent systems
+
+### [Agent Postbox](https://github.com/carrotreef/agent-postbox) · Collaborator
+
+Agent Postbox gives AI assistants a shared local mailbox for tasks and group discussions. I tested the macOS integration and checked what happens when a message is sent twice.
+
+- [WorkBuddy Desktop on macOS](https://github.com/carrotreef/agent-postbox/issues/1#issuecomment-8140719208) · I verified that WorkBuddy could import the Skill from a local package and list it as installed.
+- [Codex ↔ WorkBuddy handoff](https://github.com/carrotreef/agent-postbox/issues/1#issuecomment-8213327441) · I manually relayed WorkBuddy’s review of a sample task to Codex. Codex verified the read receipt and posted the reply to the original group. Replaying the same request created no duplicate message.
+
 ## AI applications
 
 I contributed two companion apps to [PenguinHarness](https://github.com/Prism-Shadow/penguin-harness-apps). Both run inside an agent’s workspace.
