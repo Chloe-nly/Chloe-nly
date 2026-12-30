@@ -2,6 +2,18 @@
 <p align="center"><strong>AI Systems · AI Agents · Machine Learning</strong></p>
 <p align="center">I build AI applications and contribute to open source.<br>I'm looking for an internship in AI engineering or machine learning.</p>
 
+## Machine learning
+
+### [QueryLab](https://github.com/Chloe-nly/QueryLab) · Learning to rank SQL rewrites
+
+**Can a query optimizer learn from its mistakes?** I built QueryLab to compare PostgreSQL’s cost estimates with actual execution times. It checks each rewrite against the original query row by row, then uses timing feedback to rank rewrites for new queries.
+
+I trained the ranker on 100 queries and tested it on 40 held-out queries from a synthetic e-commerce workload. Across five runs, the median reduction in total query time was **1.74%** compared with the initial cost-based ranking. In each run, 4–7 queries slowed down by more than 5%. The workbench lets you inspect the SQL and timings behind each regression.
+
+[Run locally](https://github.com/Chloe-nly/QueryLab/blob/main/README.en.md#run-locally) · [Architecture](https://github.com/Chloe-nly/QueryLab/blob/main/docs/architecture.md) · [Benchmark results](https://github.com/Chloe-nly/QueryLab/blob/main/docs/experiments.md)
+
+`JavaScript` · `Node.js` · `PostgreSQL (PGlite)` · `Recursive least squares`
+
 ## Multi-agent systems
 
 ### [Agent Postbox](https://github.com/carrotreef/agent-postbox) · Collaborator
